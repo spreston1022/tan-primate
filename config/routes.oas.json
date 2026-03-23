@@ -67,7 +67,8 @@
           },
           "policies": {
             "inbound": [
-              "api-key-inbound"
+              "api-key-inbound-1",
+              "quota-inbound"
             ]
           }
         },
